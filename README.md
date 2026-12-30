@@ -66,7 +66,7 @@ You can review the antivirus scan report for `DxO_DNG_Codec_Setup.exe` (v1.3.0.0
 
 - Only **64-bit Windows** is supported.
 - Files without a standard embedded JPEG preview are not decoded.
-- Some packaged Windows apps (such as the modern Windows Photos app) may still display an error when attempting to decode the underlying DNG 1.7 RAW stream.
+- Some packaged Windows apps may still display an error when attempting to decode the underlying DNG 1.7 RAW stream.
 - Use at your own risk.
 
 ## Credits
