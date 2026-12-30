@@ -8,6 +8,7 @@ A lightweight, standalone Windows codec and Explorer thumbnail provider for **DN
 
 - **Windows Explorer Thumbnails** — Registers a native `IThumbnailProvider` shell extension so `.dng` files show thumbnails in File Explorer without needing SageThumbs or other third-party tools.
 - **WIC Decoder** — Registers a Windows Imaging Component (`IWICBitmapDecoder`) decoder that exposes the embedded high-resolution JPEG preview.
+- **Windows Photos App Support** — Allows `.dng` files to open directly in the **Windows Photos** app by displaying the embedded JPEG preview, making it very handy for a quick first review of your photos.
 - **Self-Contained Installer** — Includes a single `DxO_DNG_Codec_Setup.exe` that installs `DxODNGCodec.dll` and `Uninstall.exe` to `C:\Program Files\DxO DNG Codec\`, with no external runtime dependencies (no JPEG XL extension, Visual C++ redistributables, or extra DLLs required).
 - **Clean Uninstall** — Available from **Windows Settings → Apps → Installed apps** or via the Start Menu shortcut.
 
